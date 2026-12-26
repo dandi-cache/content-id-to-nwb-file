@@ -1,0 +1,3 @@
+2026-12-26T07:12:07Z INFO Logging to /tmp/logs/update_2026-12-26T07-12-07Z.log.
+2026-12-26T07:12:07Z INFO Update content-id-to-nwb-file (base directory /tmp).
+2026-12-26T07:12:13Z INFO Wrote 307660 records to /tmp/derivatives/content_id_to_nwb_file.zarr in 0.1 min (peak memory 857 MiB).
